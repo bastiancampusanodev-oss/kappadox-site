@@ -1,17 +1,31 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Kappadox — Software that removes work",
-  description:
-    "Kappadox builds practical automation, AI agents, integrations and custom software for repetitive business processes.",
   metadataBase: new URL("https://kappadox.com"),
+  title: "Kappadox — Complex work, made simple",
+  description:
+    "Kappadox turns business problems into practical software, automation and AI systems that reduce repetitive work and simplify complex tasks.",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Kappadox — Software that removes work",
+    title: "Kappadox — Complex work, made simple",
     description:
-      "Automation, AI agents, integrations and custom software built around real business problems.",
+      "Practical software, automation and AI systems for small and mid-sized businesses.",
     url: "https://kappadox.com",
     siteName: "Kappadox",
+    locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Kappadox — Complex work, made simple",
+    description:
+      "Practical software, automation and AI systems for small and mid-sized businesses.",
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
   icons: {
     icon: "/favicon.svg",

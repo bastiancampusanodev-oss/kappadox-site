@@ -1,15 +1,22 @@
-# Kappadox — Landing page
+# Kappadox — landing page
 
-Minimal, dark, red-neon landing page for **kappadox.com**.
+Minimal production landing page for **https://kappadox.com**.
 
 ## Stack
 
-- Next.js
-- React
-- Tailwind CSS
+- Next.js 15
+- React 19
+- Tailwind CSS 3
 - No external image assets
 - No external font dependency
-- Ready for Vercel
+- Vercel-ready
+
+## Contact routes
+
+- Email: `hello@kappadox.com`
+- WhatsApp: `+56 9 6535 1547`
+
+Both are wired directly into the landing page CTAs.
 
 ## Run locally
 
@@ -18,11 +25,7 @@ npm install
 npm run dev
 ```
 
-Open:
-
-```text
-http://localhost:3000
-```
+Open `http://localhost:3000`.
 
 ## Production build
 
@@ -31,62 +34,19 @@ npm run build
 npm start
 ```
 
-## Before deploying
+## Deploy
 
-The site currently uses:
-
-```text
-hello@kappadox.com
-```
-
-for the contact CTA.
-
-Once Google Workspace is configured, that address can remain as-is.
-
-When you have a booking link (Google Calendar / Calendly / etc.), replace one of the CTA `mailto:` links in:
-
-```text
-app/page.js
-```
-
-with the booking URL.
-
-## Deploy to Vercel
-
-After creating the GitHub repository:
+The repository is connected to Vercel. Push to `main` and Vercel will deploy automatically.
 
 ```bash
-git init
 git add .
-git commit -m "Initial Kappadox landing"
-git branch -M main
-git remote add origin <YOUR_REPO_URL>
-git push -u origin main
+git commit -m "refactor: simplify Kappadox landing and add contact CTAs"
+git push origin main
 ```
 
-Then import the repository in Vercel and attach:
+## Page structure
 
-```text
-kappadox.com
-www.kappadox.com
-```
-
-## Design direction
-
-- Black / near-black background
-- Neon red accent
-- Minimal and technical
-- Strong typography
-- No fake testimonials
-- No fake client logos
-- Trust message based on proof-before-major-payment
-- “Built in Chile · Working globally”
-
-## Content structure
-
-1. Hero
-2. What we build
-3. How it works
-4. Proof / 50-50 trust model
-5. Why Kappadox
-6. Contact CTA
+1. Clear value proposition
+2. What Kappadox does
+3. How Kappadox works
+4. WhatsApp + email contact
