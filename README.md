@@ -1,6 +1,6 @@
-# Kappadox — landing page
+# KappaDox SpA — sitio web
 
-Minimal production landing page for **https://kappadox.com**.
+Sitio de **https://kappadox.com**, en español.
 
 ## Stack
 
@@ -16,7 +16,7 @@ Minimal production landing page for **https://kappadox.com**.
 - Email: `hello@kappadox.com`
 - WhatsApp: `+56 9 6535 1547`
 
-Both are wired directly into the landing page CTAs.
+Both are defined in `lib/site.js`.
 
 ## Run locally
 
@@ -40,13 +40,14 @@ The repository is connected to Vercel. Push to `main` and Vercel will deploy aut
 
 ```bash
 git add .
-git commit -m "refactor: simplify Kappadox landing and add contact CTAs"
+git commit -m "describe your change"
 git push origin main
 ```
 
-## Page structure
+## Páginas
 
-1. Clear value proposition
-2. What Kappadox does
-3. How Kappadox works
-4. WhatsApp + email contact
+- `/`: portada que dirige a cada público
+- `/sector-publico`: instituciones públicas y Mercado Público
+- `/empresas`: mercado privado
+
+Los datos de la empresa y los enlaces de contacto están en `lib/site.js`.
