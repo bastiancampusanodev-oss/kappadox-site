@@ -13,7 +13,7 @@ Sitio de **https://kappadox.com**, en español.
 
 ## Contact routes
 
-- Email: `hello@kappadox.com`
+- Email: `contacto@kappadox.com`
 - WhatsApp: `+56 9 6535 1547`
 
 Both are defined in `lib/site.js`.
