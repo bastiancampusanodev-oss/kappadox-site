@@ -1,41 +1,48 @@
 import "./globals.css";
+import SiteFooter from "@/components/SiteFooter";
+import SiteHeader from "@/components/SiteHeader";
+import { site } from "@/lib/site";
 
 export const metadata = {
-  metadataBase: new URL("https://kappadox.com"),
-  title: "Kappadox — Complex work, made simple",
-  description:
-    "Kappadox turns business problems into practical software, automation and AI systems that reduce repetitive work and simplify complex tasks.",
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    title: "Kappadox — Complex work, made simple",
-    description:
-      "Practical software, automation and AI systems for small and mid-sized businesses.",
-    url: "https://kappadox.com",
-    siteName: "Kappadox",
-    locale: "en_US",
-    type: "website",
-  },
-  twitter: {
-    card: "summary",
-    title: "Kappadox — Complex work, made simple",
-    description:
-      "Practical software, automation and AI systems for small and mid-sized businesses.",
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
-  icons: {
-    icon: "/favicon.svg",
+  metadataBase: new URL(site.url),
+  robots: { index: true, follow: true },
+  icons: { icon: "/favicon.svg" },
+};
+
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: site.name,
+  legalName: site.legalName,
+  taxID: site.rut,
+  url: site.url,
+  logo: `${site.url}/favicon.svg`,
+  email: site.email,
+  telephone: site.phone,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Los Militares 5620, Of. 905",
+    addressLocality: "Las Condes",
+    addressRegion: "Región Metropolitana",
+    addressCountry: "CL",
   },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="es-CL">
+      <body>
+        <a className="skip-link" href="#contenido">
+          Saltar al contenido
+        </a>
+        <SiteHeader />
+        <main id="contenido">{children}</main>
+        <SiteFooter />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }}
+        />
+      </body>
     </html>
   );
 }
